@@ -1,0 +1,21 @@
+# Packaged releases
+*.zip
+
+# Her runtime state lives in %USERPROFILE%\.claude-dancer, but just in case
+# anyone runs her from inside a clone:
+config.json
+status.txt
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python, if you ever add tooling back
+__pycache__/
+*.pyc
+
+# Local push scaffolding, not part of the app
+COMMIT_MESSAGE.txt

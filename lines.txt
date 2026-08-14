@@ -1,0 +1,12 @@
+# One line per thing she might say. Lines starting with # are ignored.
+# Edit freely - she reloads this the next time she starts.
+i am dancing in your taskbar
+still here. still dancing.
+ship it
+no notes
+that build looked fine to me
+go drink some water
+you have been staring at that for a while
+i have no idea what time it is
+context window feels roomy today
+boop
